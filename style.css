@@ -1,0 +1,82 @@
+
+
+body{
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+.items li:hover{
+    color:#FE7F9C;
+}
+
+.about:hover{
+    text-decoration: underline;
+    text-decoration-color:white ;
+}
+
+.girl{
+    height: 400px;
+
+}
+.cvbtn:hover{
+    background-color: transparent;
+    color: #FE7F9C;
+    border:#FE7F9C 2px solid;
+}
+span{
+    color: #FE7F9C;
+}
+ .projectbtn{
+    background-color: transparent;
+    border: #FE7F9C 2px solid;
+    font-weight: bold;
+    border-radius: 20px; 
+    
+}
+
+.projectbtn:hover{
+    background-color:#FE7F9C;
+    color: white;
+}
+.code{
+    filter:grayscale();
+    cursor: pointer;
+}
+.code:hover{
+    filter: none;
+}
+.about{
+    font-size: 40px;
+    position: relative;
+    left: 650px;
+    bottom: 60px;
+    color:#FE7F9C;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card1{
+    transition: all 2s;
+}
+.card1:hover{
+    transform:scale(1.1);
+    border:#FE7F9C 1px solid;
+    box-shadow:4px 6px 10px 4px #FE7F9C
+}
+.card2{
+    transition: all 2s;
+}
+.card2:hover{
+    transform:scale(1.1);
+    border:#FE7F9C 1px solid;
+     box-shadow:4px 6px 10px 4px #FE7F9C
+}
+.card3{
+    transition: all 2s;
+}
+.card3:hover{
+    transform:scale(1.1);
+    border:#FE7F9C 1px solid;
+    box-shadow:4px 6px 10px 4px #FE7F9C
+}
